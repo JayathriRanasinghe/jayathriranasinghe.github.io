@@ -95,14 +95,11 @@
       gap: 10px;
     }
 
-    /* Layout A: 1 full + 3 below + 4 below */
-    .layout-a .row-full   { grid-template-columns: 1fr; }
-    .layout-a .row-thirds { grid-template-columns: repeat(3, 1fr); }
-    .layout-a .row-quart  { grid-template-columns: repeat(4, 1fr); }
-
-    /* Layout B: 1 full + 2 halves */
-    .layout-b .row-full   { grid-template-columns: 1fr; }
-    .layout-b .row-halves { grid-template-columns: repeat(2, 1fr); }
+    /* Row types: 1, 2, 3 or 4 photos across */
+    .row-full   { grid-template-columns: 1fr; }
+    .row-halves { grid-template-columns: repeat(2, 1fr); }
+    .row-thirds { grid-template-columns: repeat(3, 1fr); }
+    .row-quart  { grid-template-columns: repeat(4, 1fr); }
 
     /* Layout C: 2 halves */
     .layout-c { grid-template-columns: repeat(2, 1fr); }
