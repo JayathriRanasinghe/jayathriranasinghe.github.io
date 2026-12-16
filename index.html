@@ -1,9 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <title>Jayathri Ranasinghe</title>
+  <title>Jayathri Ranasinghe | Software Engineer</title>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Software Engineer | Java, Spring Boot, React | Data Science &amp; Machine Learning. Full-stack software engineer who enjoys solving complex problems and turning ideas into reliable products." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jayathriranasinghe.github.io/" />
+  <meta property="og:title" content="Jayathri Ranasinghe | Software Engineer" />
+  <meta property="og:description" content="Software Engineer | Java, Spring Boot, React | Data Science &amp; Machine Learning. Full-stack software engineer who enjoys solving complex problems and turning ideas into reliable products." />
+  <meta name="twitter:card" content="summary" />
   <link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
   <link rel="stylesheet" href="assets/css/portfolio.css" />
 </head>
@@ -14,7 +20,9 @@
     <a href="#hero" class="nav-logo">JR</a>
     <ul class="nav-links">
       <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#interests">Interests</a></li>
       <li><a href="#blog">Blog</a></li>
@@ -27,7 +35,9 @@
 
   <div class="nav-mobile" id="nav-mobile">
     <a href="#hero"       onclick="closeMobile()">Home</a>
+    <a href="#about"      onclick="closeMobile()">About</a>
     <a href="#experience" onclick="closeMobile()">Experience</a>
+    <a href="#skills"     onclick="closeMobile()">Skills</a>
     <a href="#projects"   onclick="closeMobile()">Projects</a>
     <a href="#interests"  onclick="closeMobile()">Interests</a>
     <a href="#blog"       onclick="closeMobile()">Blog</a>
@@ -41,16 +51,18 @@
 
     <div class="hero-inner">
       <div class="profile-ring-wrap">
-        <img src="images/profilePic.png" alt="Jayathri Ranasinghe" class="profile-pic" />
+        <img src="images/profile-graduation.jpg" alt="Jayathri Ranasinghe" class="profile-pic" />
       </div>
 
       <span class="hero-badge">Open to opportunities</span>
       <p class="hero-greeting">Hi there, I am</p>
       <h1 class="hero-name">Jayathri Ranasinghe</h1>
       <p class="hero-subtitle">
-        <strong>Computer Engineering Graduate</strong><br>
-        Faculty of Engineering, University of Peradeniya<br>
-        Software Engineer @ Altrium PVT Ltd. · Photographer at heart
+        <strong>Software Engineer | Java, Spring Boot, React | Data Science &amp; Machine Learning</strong>
+        <small>
+          Computer Engineering Graduate, University of Peradeniya<br>
+          Photographer at heart
+        </small>
       </p>
 
       <div class="hero-cta">
@@ -60,58 +72,91 @@
     </div>
   </section>
 
+  <!-- ── About ──────────────────────────────────── -->
+  <div id="about">
+    <div class="page-section">
+      <div class="section-head reveal">
+        <h2>About</h2>
+      </div>
+
+      <div class="about-text reveal">
+        <p>Full-stack software engineer who enjoys solving complex problems and turning ideas into reliable products.</p>
+        <p>More than two years of experience building and supporting SaaS products used by businesses, across the full development cycle: designing features, building back-end services and user interfaces, integrating third-party systems, testing, and managing production releases. Comfortable taking ownership, working to tight deadlines and collaborating with teams across time zones.</p>
+        <p>Deeply interested in data science, with hands-on experience in preparing data, engineering features, and training and evaluating machine learning models, as well as building applications that put those models into users' hands. Current work continues to build on this through analytics and data visualisation.</p>
+        <p>Most excited by work where software engineering and data science meet: using data to solve real problems, and building solutions that people can rely on in production.</p>
+        <p>Always happy to connect with people in software engineering, data science and machine learning.</p>
+      </div>
+    </div>
+  </div>
+
   <!-- ── Experience ─────────────────────────────── -->
   <div class="section-band" id="experience">
     <div class="page-section">
       <div class="section-head reveal">
         <h2>Industry Experience</h2>
         <p>Places I've grown as an engineer</p>
+        <p id="total-experience"></p>
       </div>
 
       <div class="timeline">
 
-        <!-- Altrium -->
         <div class="tl-item reveal">
           <div class="tl-header">
-            <h3>Altrium &nbsp;·&nbsp; Colombo, Sri Lanka &nbsp;·&nbsp; Hybrid</h3>
-            <span class="tl-date">Sep 2024 – Present &nbsp;·&nbsp; 1 yr 9 mos</span>
+            <h3>Software Engineer</h3>
+            <span class="tl-date">Aug 2025 – Present<span data-since="2025-08"></span></span>
           </div>
+          <p class="tl-meta">Altrium | Hybrid | Colombo, Sri Lanka</p>
 
-          <div style="margin-top:0.9rem;">
-            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.4rem;margin-bottom:0.4rem;">
-              <p class="tl-project" style="margin:0;">Software Engineer</p>
-              <span class="tl-date">Aug 2025 – Present</span>
-            </div>
-            <ul>
-              <li>Continued previous work including ownership of release processes and documentation</li>
-            </ul>
-          </div>
+          <h4 class="tl-project">Sentiva: HR platform</h4>
+          <ul>
+            <li>Develop full-stack features using Java, Spring Boot, React and TypeScript.</li>
+            <li>Led development of a customer-facing feature from design to production.</li>
+            <li>Integrated third-party services using OAuth 2.0.</li>
+            <li>Co-built real-time back-end services using WebSocket, RabbitMQ and Redis, and developed the related user interfaces.</li>
+            <li>Co-develop back-end APIs and data visualisations.</li>
+            <li>Build reusable UI components.</li>
+            <li>Design test cases, write automated tests, and investigate and fix production issues.</li>
+          </ul>
 
-          <div style="margin-top:0.9rem;">
-            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.4rem;margin-bottom:0.4rem;">
-              <p class="tl-project" style="margin:0;">Associate Software Engineer</p>
-              <span class="tl-date">Sep 2024 – Jul 2025</span>
-            </div>
-            <ul>
-              <li>Contributed to a USA-based subscription management product (Aria Systems), collaborating with cross-functional teams across different time zones</li>
-              <li>Designed and implemented complex features on both frontend and backend, ensuring scalability and performance</li>
-              <li>Debugged and enhanced existing features to improve performance and maintainability</li>
-            </ul>
-          </div>
+          <h4 class="tl-project">Aria Systems: subscription management and billing platform</h4>
+          <ul>
+            <li>Developed main product features and resolved complex bugs alongside release responsibilities.</li>
+            <li>Introduced the system's first backend pagination integration, so that large lists load page by page instead of all at once.</li>
+            <li>Managed releases as the person in charge, delivering hotfixes, release fixes and security fixes across multiple product versions with overlapping deadlines.</li>
+            <li>Managed forward merges so that fixes developed in parallel were carried across versions correctly.</li>
+            <li>Coordinated dependency upgrades across QA, staging and production alongside scheduled hotfixes.</li>
+            <li>Worked directly with USA-based DevOps teams to plan and complete deployments across time zones.</li>
+          </ul>
         </div>
 
-        <!-- Job 1 -->
         <div class="tl-item reveal">
           <div class="tl-header">
-            <h3>Software Engineering Intern — ML / AI &nbsp;·&nbsp; Unicorn-Solutions (Pvt) Ltd</h3>
-            <span class="tl-date">March 2024 – Jun 2024</span>
+            <h3>Associate Software Engineer</h3>
+            <span class="tl-date">Sep 2024 – Jul 2025<span data-since="2024-09" data-until="2025-07"></span></span>
           </div>
+          <p class="tl-meta">Altrium | Hybrid | Colombo, Sri Lanka</p>
 
-          <p class="tl-project">Machine Learning Project</p>
+          <h4 class="tl-project">Aria Systems: subscription management and billing platform (USA)</h4>
           <ul>
-            <li>Data preprocessing: feature engineering &amp; encoding</li>
-            <li>Training models using traditional ML approaches</li>
-            <li>Fine-tuning and model evaluation</li>
+            <li>Designed and implemented complex front-end and back-end features, with a focus on scalability and performance.</li>
+            <li>Debugged and enhanced existing features to improve performance and maintainability.</li>
+            <li>Collaborated with cross-functional teams across different time zones.</li>
+          </ul>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-header">
+            <h3>Software Engineer Intern (AI/ML)</h3>
+            <span class="tl-date">Mar 2024 – Jun 2024<span data-since="2024-03" data-until="2024-06"></span></span>
+          </div>
+          <p class="tl-meta">Unicorn Solutions (Pvt.) Ltd | Part-time, Hybrid | Nugegoda, Sri Lanka</p>
+
+          <ul>
+            <li>Developed a machine learning solution for a client's campaign program and delivered it to the client.</li>
+            <li>Cleaned and prepared data, and engineered features for model training.</li>
+            <li>Trained and evaluated machine learning models.</li>
+            <li>Built a Flask web application and a standalone application so that the client could use the solution.</li>
+            <li>Prepared the project documentation.</li>
           </ul>
           <div class="tags">
             <span class="tag">Python</span>
@@ -123,18 +168,19 @@
           </div>
         </div>
 
-        <!-- Job 2 -->
         <div class="tl-item reveal">
           <div class="tl-header">
-            <h3>Software Engineering Intern &nbsp;·&nbsp; Unicorn-Solutions (Pvt) Ltd</h3>
-            <span class="tl-date">July 2023 – Dec 2023</span>
+            <h3>Software Engineer Intern</h3>
+            <span class="tl-date">Jul 2023 – Dec 2023<span data-since="2023-07" data-until="2023-12"></span></span>
           </div>
+          <p class="tl-meta">Unicorn Solutions (Pvt.) Ltd | Internship, On-site | Nugegoda, Sri Lanka</p>
 
-          <p class="tl-project">QuickIn — Human Resource Management System</p>
           <ul>
-            <li>Backend bug-fixes and developer testing for first production release</li>
-            <li>Fully developed the Admin Panel frontend</li>
-            <li>Azure dev-environment releases</li>
+            <li>Contributed to QuickIn, an internal human resource management application, by adding new features and stabilising existing ones.</li>
+            <li>Implemented the complete admin panel UI using React.</li>
+            <li>Delivered the application's first production release.</li>
+            <li>Fixed back-end bugs in .NET.</li>
+            <li>Preprocessed data and trained models for a machine learning project that predicted payable debt cases for campaigns.</li>
           </ul>
           <div class="tags">
             <span class="tag">React.js</span>
@@ -142,13 +188,6 @@
             <span class="tag">.NET (Minimal API)</span>
             <span class="tag">MongoDB</span>
             <span class="tag">Azure</span>
-          </div>
-
-          <p class="tl-project" style="margin-top:1rem;">Machine Learning Project</p>
-          <ul>
-            <li>Data preprocessing, model training, fine-tuning &amp; evaluation</li>
-          </ul>
-          <div class="tags">
             <span class="tag">Python</span>
             <span class="tag">Git</span>
             <span class="tag">BitBucket</span>
@@ -156,6 +195,73 @@
           </div>
         </div>
 
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Skills ─────────────────────────────────── -->
+  <div id="skills">
+    <div class="page-section">
+      <div class="section-head reveal">
+        <h2>Skills</h2>
+      </div>
+
+      <div class="cards-grid">
+        <div class="proj-card reveal">
+          <h3>Languages</h3>
+          <div class="tags">
+            <span class="tag">Java</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Python</span>
+          </div>
+        </div>
+        <div class="proj-card reveal">
+          <h3>Back end</h3>
+          <div class="tags">
+            <span class="tag">Spring Boot</span>
+            <span class="tag">Spring Security</span>
+            <span class="tag">Flask</span>
+            <span class="tag">.NET</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">OAuth 2.0</span>
+            <span class="tag">WebSocket</span>
+          </div>
+        </div>
+        <div class="proj-card reveal">
+          <h3>Front end</h3>
+          <div class="tags">
+            <span class="tag">React</span>
+            <span class="tag">Redux Toolkit</span>
+            <span class="tag">Tailwind CSS</span>
+          </div>
+        </div>
+        <div class="proj-card reveal">
+          <h3>Data and messaging</h3>
+          <div class="tags">
+            <span class="tag">MongoDB</span>
+            <span class="tag">Redis</span>
+            <span class="tag">RabbitMQ</span>
+          </div>
+        </div>
+        <div class="proj-card reveal">
+          <h3>Data science</h3>
+          <div class="tags">
+            <span class="tag">Machine learning</span>
+            <span class="tag">Data cleaning</span>
+            <span class="tag">Feature engineering</span>
+            <span class="tag">Model evaluation</span>
+            <span class="tag">Data visualisation</span>
+          </div>
+        </div>
+        <div class="proj-card reveal">
+          <h3>Practices</h3>
+          <div class="tags">
+            <span class="tag">Automated testing</span>
+            <span class="tag">Release management</span>
+            <span class="tag">Hotfix management</span>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -431,15 +537,11 @@
       <div class="contact-grid reveal">
         <div class="contact-card">
           <h4>Location</h4>
-          <p>44, Batuwita, Gonapola Junction,<br>Sri Lanka</p>
+          <p>Sri Lanka</p>
         </div>
         <div class="contact-card">
           <h4>Email</h4>
           <a href="mailto:jayathrimr@gmail.com">jayathrimr@gmail.com</a>
-        </div>
-        <div class="contact-card">
-          <h4>Phone</h4>
-          <p>+(94) 71 5751 733</p>
         </div>
       </div>
 
@@ -473,6 +575,28 @@
     const navMobile = document.getElementById('nav-mobile');
     hamburger.addEventListener('click', () => navMobile.classList.toggle('open'));
     function closeMobile() { navMobile.classList.remove('open'); }
+
+    /* Job durations, counting the first and last months (as LinkedIn does).
+       Roles without data-until are current and run to today. */
+    const monthIndex = ym => { const [y, m] = ym.split('-').map(Number); return y * 12 + m - 1; };
+    const formatMonths = total => {
+      const yrs = Math.floor(total / 12), mos = total % 12;
+      const parts = [];
+      if (yrs) parts.push(yrs + (yrs === 1 ? ' yr' : ' yrs'));
+      if (mos) parts.push(mos + (mos === 1 ? ' mo' : ' mos'));
+      return parts.join(' ');
+    };
+    const today = new Date();
+    const thisMonth = today.getFullYear() * 12 + today.getMonth();
+    let totalMonths = 0;
+    document.querySelectorAll('[data-since]').forEach(el => {
+      const end = el.dataset.until ? monthIndex(el.dataset.until) : thisMonth;
+      const months = end - monthIndex(el.dataset.since) + 1;
+      totalMonths += months;
+      el.textContent = '\u00a0·\u00a0 ' + formatMonths(months);
+    });
+    document.getElementById('total-experience').textContent =
+      'Total experience: ' + formatMonths(totalMonths) + ' (including internships)';
 
     /* Scroll reveal */
     const revealEls = document.querySelectorAll('.reveal');

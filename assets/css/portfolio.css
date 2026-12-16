@@ -239,6 +239,12 @@ ul { list-style: none; }
   font-weight: 600;
 }
 
+.hero-subtitle small {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
 .hero-cta {
   display: flex;
   gap: 1rem;
@@ -338,6 +344,13 @@ ul { list-style: none; }
   flex-shrink: 0;
 }
 
+/* ── About ──────────────────────────────────────── */
+.about-text {
+  max-width: 780px;
+  margin: 0 auto;
+}
+.about-text p + p { margin-top: 1.1rem; }
+
 /* ── Timeline ───────────────────────────────────── */
 .timeline {
   position: relative;
@@ -402,6 +415,12 @@ ul { list-style: none; }
   padding: 0.2rem 0.7rem;
   border-radius: 20px;
   white-space: nowrap;
+}
+
+.tl-meta {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-bottom: 0.7rem;
 }
 
 .tl-project {
@@ -598,7 +617,7 @@ ul { list-style: none; }
 /* ── Contact ────────────────────────────────────── */
 .contact-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 280px));
+  grid-template-columns: repeat(2, minmax(0, 280px));
   justify-content: center;
   gap: 1.1rem;
   margin-bottom: 2.5rem;
